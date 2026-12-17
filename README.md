@@ -4,9 +4,11 @@ SkinStrict AI is an interactive profile and image-analysis experience that colle
 
 **Live site:** [SkinStrict AI](https://skinstrict-ai.vercel.app/)
 
-## Project Overview & Screenshot/GIF
+## Project Overview & Screenshot
 
 The guided interface includes profile validation, browser-local profile storage, camera and file-upload flows, animated processing states, and API-driven demographic analysis with race, age, and gender selections.
+
+<img width="1882" height="885" alt="skinstrict" src="https://github.com/user-attachments/assets/ce24d2e7-c517-4f51-b4af-437f49304c73" />
 
 <!-- Screenshot/GIF placeholder: Add an image or GIF here in a future update. -->
 
